@@ -12,6 +12,12 @@
 			<trans-unit id="premium.strip.trial" xml:space="preserve">
 				<source>Start Free Trial</source>
 			</trans-unit>
+			<trans-unit id="storage.warning.headline" xml:space="preserve">
+				<source>No storage folder and no addresses selected</source>
+			</trans-unit>
+			<trans-unit id="storage.warning.description" xml:space="preserve">
+				<source>Unless a storage folder is configured via TypoScript, this map shows all addresses of the site, including those from other folders. Select addresses or set a storage folder in the plugin options.</source>
+			</trans-unit>
 
 			<trans-unit id="tx_nsgooglemap_domain_model_type">
 				<source>Searching for (Like travel_agency, restaurant)</source>

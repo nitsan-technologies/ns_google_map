@@ -4,6 +4,17 @@ declare(strict_types=1);
 
 namespace Nitsan\NsGoogleMap\Controller;
 
+/***
+ *
+ * This file is part of the "Google Map" Extension for TYPO3 CMS.
+ *
+ * For the full copyright and license information, please read the
+ * LICENSE.txt file that was distributed with this source code.
+ *
+ *  (c) 2023-2026 NITSAN Technologies Pvt Ltd
+ *
+ ***/
+
 use Nitsan\NsGoogleMap\Domain\Repository\AddressRepository;
 use Psr\Http\Message\ResponseInterface;
 use TYPO3\CMS\Core\Page\PageRenderer;

@@ -17,7 +17,7 @@ v14.3.7, frontend and the address map picker not tested.*
 
 ## Rendering
 
-- `listAction()` assigns `locations` (selected or all addresses, storage page ignored) and the content row.
+- `listAction()` assigns `locations` (selected addresses; if none, the storage folder, else all addresses) and the content row.
 - `Partials/Address/Settings.html` writes the map options and the `nsGoogleMapInit` callback inline
   (`ScriptViewHelper`); the Maps API loads async with `libraries=places` and that callback; `map.js` draws
   markers, info windows (`InfoWindow.html`) and optional clustering (`markerclusterer.js`).
