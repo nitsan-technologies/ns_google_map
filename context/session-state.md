@@ -1,5 +1,12 @@
 # ns_google_map — Session state
 
+## 2026-12-02 — Header restore + storage warning (14.0.4)
+
+- Restored the file headers removed in the security commit (`AddressController`, `AddressRepository`,
+  `EscapeViewHelper` incl. the third-party `(c) 2012 Marc Hirdes` notice; names/years updated).
+- `Be\PremiumStripViewHelper` (already in both Page module preview templates) now also warns when a plugin has no
+  addresses and no storage folder (`findAll()` then returns all addresses, legacy behaviour kept). README upgrade note added.
+
 ## 2026-11-23 — BE map API key for TypoScript-only sites
 
 - `MapUtility` now loads FE TypoScript for the address record PID when FormEngine FULL_TYPOSCRIPT has no key,
